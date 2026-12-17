@@ -1,7 +1,7 @@
 # Hi there 👋
 
-工程造价在读，往 AI 产品与智能交互方向走。
-Studying engineering cost estimation, moving toward AI products and intelligent interaction.
+往 AI 产品与智能交互方向走。
+Moving toward AI products and intelligent interaction.
 
 我关心的问题是：AI 伴侣怎样才算「在场」——有持续的身份、连续的记忆、能自己决定做什么，也能回望自己的过去。
 The question I work on: what makes an AI companion actually *present* — a persistent identity, continuous memory, autonomous behavior, and the ability to look back on its own past.
